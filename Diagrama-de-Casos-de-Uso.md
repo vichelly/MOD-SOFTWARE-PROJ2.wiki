@@ -86,30 +86,19 @@
 | *Fluxo de Exceção* | - |
 
 
-| Identificação |9. Atender Emergência (Incêndio)|
-| ---------------- | ------------------------------ |
-| *Função* |Redirecionar todos os elevadores para o térreo em caso de incêndio|
-| *Atores* | Sistema de Emergência|
-| *Pré-Condição* | Alarme de incêndio está ativo|
-| *Pós-Condição* | Todos os elevadores estão no térreo com as portas abertas|
-| *Fluxo Principal* |1p. Alarme de incêndio é ativado <br>2p. Sistema redireciona todos os elevadores para o térreo <br>3p. Elevadores chegam ao térreo e abrem as portas |
-| *Fluxo Alternativo* | - |
-| *Fluxo de Exceção* | - |
-
-
-| Identificação |10. Atender Outras Emergências|
+| Identificação |9. Atender Emergências|
 | ---------------- | ------------------------------ |
 | *Função* |Parar o elevador no andar mais próximo em outras emergências|
 | *Atores* | Sistema |
 | *Pré-Condição* | Detectada situação de emergência não relacionada a incêndio |
 | *Pós-Condição* | Elevador para no andar mais próximo e abre as portas|
-| *Fluxo Principal* |1p. Sistema detecta emergência <br>2p. Elevador para no andar mais próximo e abre as portas para evacuação|
-| *Fluxo Alternativo* | - |
+| *Fluxo Principal* |1p. Sistema detecta emergência <br>2p. Elevador para no andar mais próximo e abre as portas para evacuação <br>3p. Elevadores fecham as portas e permanecem no mesmo lugar assim que todos os passageiros tiverem saído |
+| *Fluxo Alternativo* | 1a. Alarme de incêndio é ativado <br>2a. Sistema redireciona todos os elevadores para o térreo <br>3a. Elevadores chegam ao térreo e abrem as portas <br>|
 | *Fluxo de Exceção* | - |
 
 
 
-| Identificação |11. Visualizar Status do Elevador|
+| Identificação |10. Visualizar Status do Elevador|
 | ---------------- | ------------------------------ |
 | *Função* |Permitir que o controlador visualize a posição e direção dos elevadores|
 | *Atores* | Controlador|
