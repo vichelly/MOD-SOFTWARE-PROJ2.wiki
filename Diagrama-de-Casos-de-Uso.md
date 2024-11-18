@@ -50,21 +50,10 @@
 | *Pós-Condição* | Usuário se encontra no andar desejado |
 | *Fluxo Principal* |1p. Usuário solicita acesso ao andar desejado 2p. Elevador se move para o andar solicitado <br>2p. Sistema atualiza display interno e externo com a posição e direção do elevador <br>4p. Elevador chega ao andar solicitado e deixa abre as portas para que o usuário possa acessar o andar|
 | *Fluxo Alternativo* | 1a. Usuário solicita acesso a um andar VIP <br>2a. Sistema realiza o reconhecimento facial do usuário <br>3a. Se o usuário for identificado como VIP, acesso ao andar é liberado <br>4a. Retorna ao passo 4p do fluxo principal. |
-| *Fluxo de Exceção* | - |
+| *Fluxo de Exceção* | 1e. Caso o elavador exceda o peso limite, sistema emite um aviso e para o elevador no andar mais próximo <br>3p. Operação do elevador é retomada quando o peso volta ao normal |
 
 
-| Identificação |6. Monitorar Carga do Elevador|
-| ---------------- | ------------------------------ |
-| *Função* |Detectar e alertar quando a carga do elevador excede o limite|
-| *Atores* | Elevador|
-| *Pré-Condição* | Elevador em operação|
-| *Pós-Condição* | Sistema alerta sobre excesso de carga e interrompe a operação do elevador|
-| *Fluxo Principal* |1p. Sistema monitora continuamente o peso no elevador <br>2p. Se o peso exceder o limite, sistema emite um aviso e para o elevador no andar mais próximo <br>3p. Operação do elevador é retomada quando o peso volta ao normal |
-| *Fluxo Alternativo* | - |
-| *Fluxo de Exceção* | - |
-
-
-| Identificação |7. Acessar Informações de Login|
+| Identificação |6. Acessar Informações de Login|
 | ---------------- | ------------------------------ |
 | *Função* |Mostrar data e hora do último login dos usuários controladores |
 | *Atores* | Controlador|
@@ -75,7 +64,7 @@
 | *Fluxo de Exceção* | - |
 
 
-| Identificação |8. Atender Emergências|
+| Identificação |7. Atender Emergências|
 | ---------------- | ------------------------------ |
 | *Função* |Parar o elevador no andar mais próximo em outras emergências|
 | *Atores* | Sistema |
@@ -86,8 +75,7 @@
 | *Fluxo de Exceção* | - |
 
 
-
-| Identificação |9. Visualizar Status do Elevador|
+| Identificação |8. Visualizar Status do Elevador|
 | ---------------- | ------------------------------ |
 | *Função* |Permitir que o controlador visualize a posição e direção dos elevadores|
 | *Atores* | Controlador|
