@@ -34,7 +34,7 @@
 | Identificação |4. Chamar Elevador |
 | ---------------- | ------------------------------ |
 | *Função* | Permitir que o hóspede chame o elevador a partir do painel externo |
-| *Atores* | Usuário do Elevador (Hóspede) |
+| *Atores* | Usuário do Elevador |
 | *Pré-Condição* | Estar na área de botoeira externa |
 | *Pós-Condição* | Elevador é chamado para o andar do usuário|
 | *Fluxo Principal* |1p. Usuário pressiona o botão de chamada do elevador <br>2p. Sistema identifica o andar do usuário e direciona um elevador para o local <br>3p. Elevador chega ao andar do usuário e abre as portas |
@@ -42,29 +42,18 @@
 | *Fluxo de Exceção* | 1e. Todos os elevadores estão ocupados <br>2e. Sistema exibe um tempo estimado de espera |
 
 
-| Identificação |5. Reconhecer Usuário VIP|
-| ---------------- | ------------------------------ |
-| *Função* | Permitir acesso aos andares VIP usando reconhecimento facial|
-| *Atores* | Usuário do Elevador (Hóspede) |
-| *Pré-Condição* | Usuário está no elevador e o sistema de reconhecimento facial está ativo |
-| *Pós-Condição* | Acesso concedido ao andar VIP|
-| *Fluxo Principal* |1p. Usuário solicita acesso a um andar VIP <br>2p. Sistema realiza o reconhecimento facial do usuário <br>3p. Se o usuário for identificado como VIP, acesso ao andar é liberado |
-| *Fluxo Alternativo* | - |
-| *Fluxo de Exceção* | 1e. Reconhecimento facial falha <br>2e. Sistema solicita nova tentativa ou recusa o acesso |
-
-
-| Identificação |6. Indicar Posição e Direção|
+| Identificação |5. Utilização Elevador|
 | ---------------- | ------------------------------ |
 | *Função* | Exibir andar atual e direção do elevador|
-| *Atores* | Sistema |
+| *Atores* | Usuário do Elevador |
 | *Pré-Condição* | Elevador está em operação |
-| *Pós-Condição* | Andar atual e direção são exibidos ao usuário|
-| *Fluxo Principal* |1p. Elevador se move para o andar solicitado <br>2p. Sistema atualiza display interno e externo com a posição e direção do elevador |
-| *Fluxo Alternativo* | - |
+| *Pós-Condição* | Usuário se encontra no andar desejado |
+| *Fluxo Principal* |1p. Usuário solicita acesso ao andar desejado 2p. Elevador se move para o andar solicitado <br>2p. Sistema atualiza display interno e externo com a posição e direção do elevador <br>4p. Elevador chega ao andar solicitado e deixa abre as portas para que o usuário possa acessar o andar|
+| *Fluxo Alternativo* | 1a. Usuário solicita acesso a um andar VIP <br>2a. Sistema realiza o reconhecimento facial do usuário <br>3a. Se o usuário for identificado como VIP, acesso ao andar é liberado <br>4a. Retorna ao passo 4p do fluxo principal. |
 | *Fluxo de Exceção* | - |
 
 
-| Identificação |7. Acessar Informações de Login|
+| Identificação |6. Acessar Informações de Login|
 | ---------------- | ------------------------------ |
 | *Função* |Mostrar data e hora do último login dos usuários controladores |
 | *Atores* | Controlador|
@@ -75,7 +64,7 @@
 | *Fluxo de Exceção* | - |
 
 
-| Identificação |8. Monitorar Carga do Elevador|
+| Identificação |7. Monitorar Carga do Elevador|
 | ---------------- | ------------------------------ |
 | *Função* |Detectar e alertar quando a carga do elevador excede o limite|
 | *Atores* | Elevador|
@@ -86,7 +75,7 @@
 | *Fluxo de Exceção* | - |
 
 
-| Identificação |9. Atender Emergências|
+| Identificação |8. Atender Emergências|
 | ---------------- | ------------------------------ |
 | *Função* |Parar o elevador no andar mais próximo em outras emergências|
 | *Atores* | Sistema |
@@ -98,7 +87,7 @@
 
 
 
-| Identificação |10. Visualizar Status do Elevador|
+| Identificação |9. Visualizar Status do Elevador|
 | ---------------- | ------------------------------ |
 | *Função* |Permitir que o controlador visualize a posição e direção dos elevadores|
 | *Atores* | Controlador|
