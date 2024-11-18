@@ -53,24 +53,24 @@
 | *Fluxo de Exceção* | - |
 
 
-| Identificação |6. Acessar Informações de Login|
-| ---------------- | ------------------------------ |
-| *Função* |Mostrar data e hora do último login dos usuários controladores |
-| *Atores* | Controlador|
-| *Pré-Condição* | Estar logado como controlador|
-| *Pós-Condição* | Informação de login visualizada|
-| *Fluxo Principal* |1p. Controlador acessa a seção de informações do sistema <br>2p. Sistema exibe a data e hora do último login do usuário controlador |
-| *Fluxo Alternativo* | - |
-| *Fluxo de Exceção* | - |
-
-
-| Identificação |7. Monitorar Carga do Elevador|
+| Identificação |6. Monitorar Carga do Elevador|
 | ---------------- | ------------------------------ |
 | *Função* |Detectar e alertar quando a carga do elevador excede o limite|
 | *Atores* | Elevador|
 | *Pré-Condição* | Elevador em operação|
 | *Pós-Condição* | Sistema alerta sobre excesso de carga e interrompe a operação do elevador|
 | *Fluxo Principal* |1p. Sistema monitora continuamente o peso no elevador <br>2p. Se o peso exceder o limite, sistema emite um aviso e para o elevador no andar mais próximo <br>3p. Operação do elevador é retomada quando o peso volta ao normal |
+| *Fluxo Alternativo* | - |
+| *Fluxo de Exceção* | - |
+
+
+| Identificação |7. Acessar Informações de Login|
+| ---------------- | ------------------------------ |
+| *Função* |Mostrar data e hora do último login dos usuários controladores |
+| *Atores* | Controlador|
+| *Pré-Condição* | Estar logado como controlador|
+| *Pós-Condição* | Informação de login visualizada|
+| *Fluxo Principal* |1p. Controlador acessa a seção de informações do sistema <br>2p. Sistema exibe a data e hora do último login do usuário controlador |
 | *Fluxo Alternativo* | - |
 | *Fluxo de Exceção* | - |
 
