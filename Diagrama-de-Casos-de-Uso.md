@@ -1,3 +1,6 @@
+![Diagrama em branco (1)](https://github.com/user-attachments/assets/94874bc3-4686-4ddd-8837-3556885261a0)
+
+
 | Identificação | 1. Gerenciar Usuários |
 | ---------------- | ------------------------------ |
 | *Função* | Permitir que o usuário master gerencie usuários e permissões no sistema |
@@ -52,14 +55,13 @@
 | *Fluxo Alternativo* | 1a. Usuário solicita acesso a um andar VIP <br>2a. Sistema realiza o reconhecimento facial do usuário <br>3a. Se o usuário for identificado como VIP, acesso ao andar é liberado <br>4a. Retorna ao passo 4p do fluxo principal. |
 | *Fluxo de Exceção* | 1e. Caso o elavador exceda o peso limite, sistema emite um aviso e para o elevador no andar mais próximo <br>3p. Operação do elevador é retomada quando o peso volta ao normal |
 
-
-| Identificação |6. Acessar Informações de Login|
+| Identificação |6. Visualizar Status do Elevador|
 | ---------------- | ------------------------------ |
-| *Função* |Mostrar data e hora do último login dos usuários controladores |
+| *Função* |Permitir que o controlador visualize a posição e direção dos elevadores|
 | *Atores* | Controlador|
 | *Pré-Condição* | Estar logado como controlador|
-| *Pós-Condição* | Informação de login visualizada|
-| *Fluxo Principal* |1p. Controlador acessa a seção de informações do sistema <br>2p. Sistema exibe a data e hora do último login do usuário controlador |
+| *Pós-Condição* | Informações do status dos elevadores visualizadas|
+| *Fluxo Principal* |1p. Controlador acessa o painel de status <br>2p. Sistema exibe a posição atual e direção de cada elevador|
 | *Fluxo Alternativo* | - |
 | *Fluxo de Exceção* | - |
 
@@ -74,13 +76,12 @@
 | *Fluxo Alternativo* | 1a. Alarme de incêndio é ativado <br>2a. Sistema redireciona todos os elevadores para o térreo <br>3a. Elevadores chegam ao térreo e abrem as portas <br>|
 | *Fluxo de Exceção* | - |
 
-
-| Identificação |8. Visualizar Status do Elevador|
+| Identificação |8. Acessar Informações de Login|
 | ---------------- | ------------------------------ |
-| *Função* |Permitir que o controlador visualize a posição e direção dos elevadores|
+| *Função* |Mostrar data e hora do último login dos usuários controladores |
 | *Atores* | Controlador|
 | *Pré-Condição* | Estar logado como controlador|
-| *Pós-Condição* | Informações do status dos elevadores visualizadas|
-| *Fluxo Principal* |1p. Controlador acessa o painel de status <br>2p. Sistema exibe a posição atual e direção de cada elevador|
+| *Pós-Condição* | Informação de login visualizada|
+| *Fluxo Principal* |1p. Controlador acessa a seção de informações do sistema <br>2p. Sistema exibe a data e hora do último login do usuário controlador |
 | *Fluxo Alternativo* | - |
 | *Fluxo de Exceção* | - |
