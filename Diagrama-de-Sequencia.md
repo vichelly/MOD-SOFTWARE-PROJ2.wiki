@@ -8,6 +8,7 @@
 ![Diagrama em branco (4)](https://github.com/user-attachments/assets/07fc0721-0cce-427c-a814-c887b0ad3ca8)
 
 # Chamar Elevadores
+![Diagrama em branco (5)](https://github.com/user-attachments/assets/8f15b575-9933-4f50-a14d-41695367f486)
 
 # Utilizar Elevadores
 
