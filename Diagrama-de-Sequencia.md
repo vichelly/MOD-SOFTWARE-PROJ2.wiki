@@ -14,7 +14,7 @@
 ![Diagrama em branco (6)](https://github.com/user-attachments/assets/26342163-5b6a-4c73-9fed-df9b72a51a9a)
 
 # Visualizar Status do Elevador
-![Diagrama em branco (7)](https://github.com/user-attachments/assets/15389974-589a-400c-9ede-170eb0fe8399)
+![Diagrama em branco (13)](https://github.com/user-attachments/assets/8693f2f5-410a-412d-9f16-26a7392301cb)
 
 # Atender Emergências
 ![Diagrama em branco (8)](https://github.com/user-attachments/assets/bcb92418-ddea-4540-9033-ac559f683e06)
