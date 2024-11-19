@@ -11,6 +11,7 @@
 ![Diagrama em branco (5)](https://github.com/user-attachments/assets/8f15b575-9933-4f50-a14d-41695367f486)
 
 # Utilizar Elevadores
+![Diagrama em branco (6)](https://github.com/user-attachments/assets/26342163-5b6a-4c73-9fed-df9b72a51a9a)
 
 # Visualizar Status do Elevador
 
