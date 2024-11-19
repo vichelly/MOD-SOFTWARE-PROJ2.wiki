@@ -20,3 +20,4 @@
 ![Diagrama em branco (8)](https://github.com/user-attachments/assets/bcb92418-ddea-4540-9033-ac559f683e06)
 
 # Acessar Informações de Login
+![Diagrama em branco (9)](https://github.com/user-attachments/assets/60f71091-2010-4acd-b30b-f3015e372535)
