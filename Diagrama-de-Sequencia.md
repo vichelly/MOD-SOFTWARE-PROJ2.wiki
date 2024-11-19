@@ -5,6 +5,7 @@
 ![Diagrama em branco (3)](https://github.com/user-attachments/assets/f2c28b13-a39d-47b2-be5d-221174b1a20c)
 
 # Configurar Elevadores
+![Diagrama em branco (4)](https://github.com/user-attachments/assets/07fc0721-0cce-427c-a814-c887b0ad3ca8)
 
 # Chamar Elevadores
 
