@@ -1,1 +1,2 @@
-![Diagramas de Classe UML Exemplo(6)](https://github.com/user-attachments/assets/b81754f4-acf4-4dcc-83a5-8bdfbfd27779)
+
+![Diagramas de Classe UML Exemplo(7)](https://github.com/user-attachments/assets/d46eb6b0-a0db-4140-940a-0e2b49a3da6e)
