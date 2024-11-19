@@ -51,7 +51,7 @@
 | *Atores* | Usuário do Elevador |
 | *Pré-Condição* | Elevador está em operação |
 | *Pós-Condição* | Usuário se encontra no andar desejado |
-| *Fluxo Principal* |1p. Usuário solicita acesso ao andar desejado 2p. Elevador se move para o andar solicitado <br>2p. Sistema atualiza display interno e externo com a posição e direção do elevador <br>4p. Elevador chega ao andar solicitado e deixa abre as portas para que o usuário possa acessar o andar|
+| *Fluxo Principal* |1p. Usuário solicita acesso ao andar desejado <br>2p. Elevador se move para o andar solicitado <br>3p. Sistema atualiza display interno e externo com a posição e direção do elevador <br>4p. Elevador chega ao andar solicitado e deixa abre as portas para que o usuário possa acessar o andar|
 | *Fluxo Alternativo* | 1a. Usuário solicita acesso a um andar VIP <br>2a. Sistema realiza o reconhecimento facial do usuário <br>3a. Se o usuário for identificado como VIP, acesso ao andar é liberado <br>4a. Retorna ao passo 4p do fluxo principal. |
 | *Fluxo de Exceção* | 1e. Caso o elavador exceda o peso limite, sistema emite um aviso e para o elevador no andar mais próximo <br>3p. Operação do elevador é retomada quando o peso volta ao normal |
 
