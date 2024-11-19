@@ -2,6 +2,7 @@
 ![Diagrama em branco (2)](https://github.com/user-attachments/assets/01dca2b7-e3c0-413d-a54f-a76c9c91fc0a)
 
 # Registrar Ações em Log
+![Diagrama em branco (3)](https://github.com/user-attachments/assets/f2c28b13-a39d-47b2-be5d-221174b1a20c)
 
 # Configurar Elevadores
 
