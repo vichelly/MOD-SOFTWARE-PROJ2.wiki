@@ -11,3 +11,4 @@
 ![Diagrama em branco (15)](https://github.com/user-attachments/assets/5da126ba-0c0b-4c85-930a-f8cba35fae02)
 
 # Emergência
+![Diagrama em branco (16)](https://github.com/user-attachments/assets/196c0ea1-f1bc-40e7-b586-7524dbadc888)
