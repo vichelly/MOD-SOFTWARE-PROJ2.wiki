@@ -8,5 +8,6 @@
 ![Diagrama em branco (12)](https://github.com/user-attachments/assets/c79b8d3a-bb05-4c79-ba30-ebcdc859b216)
 
 # Elevador
+![Diagrama em branco (15)](https://github.com/user-attachments/assets/5da126ba-0c0b-4c85-930a-f8cba35fae02)
 
 # Emergência
